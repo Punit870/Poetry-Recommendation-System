@@ -1,0 +1,18 @@
+node_modules/
+.env
+*.log
+npm-debug.log*
+
+# Generated CSV exports - these now go to Google Drive, not committed locally
+/exports/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Service account key file - NEVER commit this
+google-service-account.json
